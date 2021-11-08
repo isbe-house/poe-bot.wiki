@@ -26,4 +26,10 @@ There are some limitations to be aware of with this command.
 - It generally doesn't know how to handle anything more complex than currency and some basic trade Items. Armor, Weapons, and Trinkets are 0 value. 
 - It takes 5 minutes before I can access the stash tab after you last edited it. This means you need to edit the stash, then not touch it for 5 minutes, then run this command. If you run it sooner than that you will get old data. 
 
+## /poe character
 
+**WIP**, currently really doesn't do anything.
+
+## /poe test
+
+This does nothing, please ignore.
